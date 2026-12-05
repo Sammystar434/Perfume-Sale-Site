@@ -1,0 +1,128 @@
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --Green500: hsl(158, 36%, 37%);
+  --Green700: hsl(158, 42%, 18%);
+}
+
+.montserrat-firstfont {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.fraunces-secondfont {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--Cream);
+}
+.container {
+  max-width: 650px;
+  background-color: var(--White);
+  display: flex;
+  justify-self: center;
+  border-radius: 15px;
+  margin: 100px auto;
+}
+.mobile-img {
+  display: none;
+}
+.image {
+  width: 250px;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+}
+
+.text {
+  padding-top: 25px;
+  padding-left: 30px;
+  width: 280px;
+  font-size: 14px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+}
+.top-text {
+  opacity: 0.7;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+.big-text {
+  max-width: 200px;
+  line-height: 0.99;
+  margin-top: 20px;
+}
+.description {
+  opacity: 0.7;
+  line-height: 1.4;
+  margin-top: 20px;
+}
+.prices {
+  display: flex;
+  margin-top: 20px;
+}
+.strike {
+  margin: 7px 20px;
+  opacity: 0.6;
+}
+.price {
+  color: var(--Green500);
+}
+
+.btn {
+  background-color: var(--Green500);
+  border: none;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  color: var(--White);
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn img {
+  object-fit: contain;
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    flex-direction: column;
+    width: 90%;
+  }
+  .mobile-img {
+    display: block;
+    width: 100%;
+    border-radius: 15px 15px 0 0;
+  }
+  .image {
+    display: none;
+  }
+  .text {
+    width: 100%;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .big-text {
+    max-width: 100%;
+  }
+  .description {
+    font-weight: 500;
+  }
+}
